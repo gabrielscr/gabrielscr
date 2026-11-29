@@ -44,12 +44,12 @@
     "fails": 0
   },
   "stopaposta": {
-    "up": true,
-    "fails": 1
+    "up": false,
+    "fails": 2
   },
   "tiradez": {
-    "up": true,
-    "fails": 1
+    "up": false,
+    "fails": 2
   },
   "uplevfit": {
     "up": true,

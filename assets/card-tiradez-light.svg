@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 410 330" width="410" height="330" role="img" aria-labelledby="t d">
 <title id="t">TiraDez, app de ensino</title>
-<desc id="d">TiraDez: Professor 3D particular do 1º ano ao ENEM, com ajuda de IA e voz. nas lojas. Stack: Flutter · .NET · Next.js.</desc>
+<desc id="d">TiraDez: Professor 3D particular do 1º ano ao ENEM, com ajuda de IA e voz. fora do ar. Stack: Flutter · .NET · Next.js.</desc>
 <defs><radialGradient id="cdA" cx="18%" cy="0%" r="95%"><stop offset="0" stop-color="#1D4ED8" stop-opacity="0.12"/><stop offset="0.55" stop-color="#E8EEFB" stop-opacity="0"/></radialGradient>
 <radialGradient id="cdB" cx="100%" cy="100%" r="80%"><stop offset="0" stop-color="#0E7490" stop-opacity="0.1"/><stop offset="1" stop-color="#F3F6FD" stop-opacity="0"/></radialGradient>
 <linearGradient id="cdL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8EEFB"/><stop offset="1" stop-color="#F3F6FD"/></linearGradient>
@@ -15,7 +15,7 @@
 <style>
 text{font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif}
 .m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
-.led{animation:p 2.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:.45}50%{opacity:1}}
+
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
 
@@ -27,14 +27,14 @@ text{font-family:ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', '
 <g>
 <rect x="18" y="16" width="121.6" height="24" rx="12" fill="#050A18" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.14"/>
 <text class="m" x="78.815" y="32.2" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.8" fill="#C9D6F2">APP DE ENSINO</text>
-<rect x="282.4" y="16" width="109.6" height="24" rx="12" fill="#050A18" fill-opacity="0.78" stroke="#047857" stroke-opacity="0.55"/>
-<circle class="led" cx="297.4" cy="28" r="4.5" fill="#047857"/>
-<text class="m" x="308.4" y="32.2" font-size="11" font-weight="700" letter-spacing="0.8" fill="#EAF1FF">NAS LOJAS</text>
+<rect x="274.9" y="16" width="117.1" height="24" rx="12" fill="#050A18" fill-opacity="0.78" stroke="#B91C1C" stroke-opacity="0.55"/>
+<circle class="led" cx="289.9" cy="28" r="4.5" fill="#b91c1c"/>
+<text class="m" x="300.9" y="32.2" font-size="11" font-weight="700" letter-spacing="0.8" fill="#EAF1FF">FORA DO AR</text>
 </g>
 <text x="24" y="224" font-size="22" font-weight="800" letter-spacing="-0.3" fill="#0B1330">TiraDez</text>
 <text x="24" y="248" font-size="14.5" fill="#42557F">Professor 3D particular do 1º ano ao ENEM,</text><text x="24" y="267" font-size="14.5" fill="#42557F">com ajuda de IA e voz.</text>
 <line x1="24" y1="290" x2="386" y2="290" stroke="#C9D6F0" stroke-opacity="0.8"/>
 <text class="m" x="24" y="313" font-size="12.5" fill="#6E7FA6">Flutter · .NET · Next.js</text>
-<text class="m" x="386" y="313" text-anchor="end" font-size="12.5" font-weight="700" fill="#0E7490">abrir ↗</text>
+<text class="m" x="386" y="313" text-anchor="end" font-size="12" fill="#6E7FA6">sem link</text>
 
 </svg>
