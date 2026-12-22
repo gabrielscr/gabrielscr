@@ -45,11 +45,11 @@
   },
   "stopaposta": {
     "up": false,
-    "fails": 24
+    "fails": 25
   },
   "tiradez": {
     "up": false,
-    "fails": 24
+    "fails": 25
   },
   "uplevfit": {
     "up": true,
